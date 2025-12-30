@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精品商城 - 首页</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>精品商城</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#products">商品</a></li>
+                <li><a href="#brands">品牌</a></li>
+                <li><a href="#membership">会员</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-cart">购物车 (0)</button>
+                <button class="btn-login">登录</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 首页大图轮播 -->
+    <section class="hero-section" id="home">
+        <div class="hero-slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1920&h=800&fit=crop" alt="时尚新品">
+                <div class="slide-content">
+                    <h2>春季新品上市</h2>
+                    <p>精选时尚单品，打造你的专属风格</p>
+                    <button class="btn-primary">立即购买</button>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=1920&h=800&fit=crop" alt="限时优惠">
+                <div class="slide-content">
+                    <h2>限时特惠</h2>
+                    <p>全场商品低至5折，错过再等一年</p>
+                    <button class="btn-primary">查看详情</button>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=1920&h=800&fit=crop" alt="品牌推荐">
+                <div class="slide-content">
+                    <h2>品牌精选</h2>
+                    <p>汇聚全球知名品牌，品质保证</p>
+                    <button class="btn-primary">探索品牌</button>
+                </div>
+            </div>
+        </div>
+        <div class="slider-controls">
+            <button class="prev-btn">‹</button>
+            <button class="next-btn">›</button>
+        </div>
+        <div class="slider-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- 品牌分类 -->
+    <section class="brand-categories" id="brands">
+        <div class="container">
+            <h2 class="section-title">品牌分类</h2>
+            <div class="category-grid">
+                <div class="category-card" data-category="clothing">
+                    <div class="category-icon">👔</div>
+                    <h3>衣服</h3>
+                    <p>时尚服饰，潮流搭配</p>
+                    <span class="category-count">500+ 商品</span>
+                </div>
+                <div class="category-card" data-category="shoes">
+                    <div class="category-icon">👟</div>
+                    <h3>鞋子</h3>
+                    <p>舒适运动，时尚休闲</p>
+                    <span class="category-count">300+ 商品</span>
+                </div>
+                <div class="category-card" data-category="bags">
+                    <div class="category-icon">👜</div>
+                    <h3>包包</h3>
+                    <p>精致配饰，品质之选</p>
+                    <span class="category-count">200+ 商品</span>
+                </div>
+                <div class="category-card" data-category="accessories">
+                    <div class="category-icon">⌚</div>
+                    <h3>配饰</h3>
+                    <p>精美饰品，点缀生活</p>
+                    <span class="category-count">150+ 商品</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 热点商品 -->
+    <section class="hot-products" id="products">
+        <div class="container">
+            <h2 class="section-title">热点商品</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-badge hot">热销</div>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop" alt="商品1">
+                    <div class="product-info">
+                        <h3>时尚休闲T恤</h3>
+                        <p class="product-desc">纯棉材质，舒适透气</p>
+                        <div class="product-price">
+                            <span class="current-price">¥199</span>
+                            <span class="original-price">¥299</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge new">新品</div>
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop" alt="商品2">
+                    <div class="product-info">
+                        <h3>运动休闲鞋</h3>
+                        <p class="product-desc">轻便舒适，适合日常运动</p>
+                        <div class="product-price">
+                            <span class="current-price">¥599</span>
+                            <span class="original-price">¥799</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge hot">热销</div>
+                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=400&fit=crop" alt="商品3">
+                    <div class="product-info">
+                        <h3>经典牛仔裤</h3>
+                        <p class="product-desc">经典版型，百搭单品</p>
+                        <div class="product-price">
+                            <span class="current-price">¥399</span>
+                            <span class="original-price">¥499</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge sale">特价</div>
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=400&h=400&fit=crop" alt="商品4">
+                    <div class="product-info">
+                        <h3>时尚连衣裙</h3>
+                        <p class="product-desc">优雅设计，展现女性魅力</p>
+                        <div class="product-price">
+                            <span class="current-price">¥299</span>
+                            <span class="original-price">¥399</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge new">新品</div>
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&h=400&fit=crop" alt="商品5">
+                    <div class="product-info">
+                        <h3>休闲运动鞋</h3>
+                        <p class="product-desc">透气网面，缓震舒适</p>
+                        <div class="product-price">
+                            <span class="current-price">¥699</span>
+                            <span class="original-price">¥899</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-badge hot">热销</div>
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop" alt="商品6">
+                    <div class="product-info">
+                        <h3>经典白衬衫</h3>
+                        <p class="product-desc">商务休闲，多场合适用</p>
+                        <div class="product-price">
+                            <span class="current-price">¥249</span>
+                            <span class="original-price">¥349</span>
+                        </div>
+                        <button class="btn-add-cart">加入购物车</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 会员权限 -->
+    <section class="membership" id="membership">
+        <div class="container">
+            <h2 class="section-title">会员特权</h2>
+            <div class="membership-cards">
+                <div class="membership-card">
+                    <div class="membership-level">普通会员</div>
+                    <div class="membership-price">免费</div>
+                    <ul class="membership-benefits">
+                        <li>✓ 注册即享会员身份</li>
+                        <li>✓ 享受会员价格</li>
+                        <li>✓ 积分奖励计划</li>
+                        <li>✓ 生日专属优惠</li>
+                    </ul>
+                    <button class="btn-membership">立即注册</button>
+                </div>
+                <div class="membership-card featured">
+                    <div class="membership-badge">推荐</div>
+                    <div class="membership-level">黄金会员</div>
+                    <div class="membership-price">¥299/年</div>
+                    <ul class="membership-benefits">
+                        <li>✓ 所有普通会员权益</li>
+                        <li>✓ 专享9折优惠</li>
+                        <li>✓ 免费配送服务</li>
+                        <li>✓ 优先客服支持</li>
+                        <li>✓ 专属会员活动</li>
+                        <li>✓ 积分双倍奖励</li>
+                    </ul>
+                    <button class="btn-membership">立即开通</button>
+                </div>
+                <div class="membership-card">
+                    <div class="membership-level">钻石会员</div>
+                    <div class="membership-price">¥599/年</div>
+                    <ul class="membership-benefits">
+                        <li>✓ 所有黄金会员权益</li>
+                        <li>✓ 专享8折优惠</li>
+                        <li>✓ 免费退换货</li>
+                        <li>✓ 专属客服经理</li>
+                        <li>✓ 新品优先体验</li>
+                        <li>✓ 积分三倍奖励</li>
+                        <li>✓ 年度礼品赠送</li>
+                    </ul>
+                    <button class="btn-membership">立即开通</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>精品商城致力于为您提供最优质的商品和服务</p>
+                </div>
+                <div class="footer-section">
+                    <h3>客户服务</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">配送说明</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p>客服热线：400-123-4567</p>
+                    <p>邮箱：service@shop.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 精品商城. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
